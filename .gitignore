@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+data/.admin-auth.json
+data/.secret
+server/uploads/*
+!server/uploads/.gitkeep
